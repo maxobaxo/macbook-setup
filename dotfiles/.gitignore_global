@@ -1,0 +1,50 @@
+# Global gitignore — applies to every repo on this machine.
+# Linked to ~/.gitignore_global by scripts/07-git.sh.
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.cursor/                # per-machine cursor state (keep .cursor/rules tracked per-project if you want)
+
+# Logs / OS noise
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Env files (people commit these by accident way too often)
+.env
+.env.local
+.env.*.local
+
+# Direnv
+.envrc
+
+# Node / build
+node_modules/
+dist/
+build/
+coverage/
+
+# Rust
+target/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.mypy_cache/
+.pytest_cache/
